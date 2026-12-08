@@ -16,7 +16,7 @@
   --sage: #8f9f80;
   --sage-light: #dfe6d5;
 
-  --f-script: "Great Vibes", cursive;
+  --f-script: "Alex Brush", cursive;
   --f-serif: "Cormorant Garamond", Georgia, serif;
   --f-sans: "Jost", "Helvetica Neue", Arial, sans-serif;
 
@@ -373,7 +373,7 @@ a { color: inherit; }
   -webkit-background-clip: text; background-clip: text;
   -webkit-text-fill-color: transparent;
   animation: shimmer 7s ease-in-out infinite;
-  padding: 0 .15em;
+  padding: 0 .22em;
 }
 @keyframes shimmer { 0%,100% { background-position: 100% 0; } 50% { background-position: 0 0; } }
 .hero__amp {
