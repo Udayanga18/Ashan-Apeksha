@@ -71,15 +71,14 @@ window.WEDDING = {
   music: "",
 
   /* ---------- Guest Wishes Book (shared online) ----------
-     Paste your Firebase web-app config here (see README.md).
-     While this is empty, wishes are only saved on the current device
-     (preview mode) and other guests will NOT see them.                    */
+     Firebase web-app configuration for live shared wishes.                 */
   firebase: {
-    apiKey: "",
-    authDomain: "",
-    projectId: "",
-    storageBucket: "",
-    messagingSenderId: "",
-    appId: ""
+    apiKey: "AIzaSyDWVdz7E9aumgAbjmBzYswUgUenrT9NeWY",
+    authDomain: "ashan-apeksha-2.firebaseapp.com",
+    projectId: "ashan-apeksha-2",
+    storageBucket: "ashan-apeksha-2.firebasestorage.app",
+    messagingSenderId: "891315364924",
+    appId: "1:891315364924:web:abcd6e9e2bb58bc2cd4f39",
+    measurementId: "G-0CZLXRZB0X"
   }
 };
