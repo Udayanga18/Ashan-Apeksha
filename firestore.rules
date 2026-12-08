@@ -1,0 +1,32 @@
+rules_version = '2';
+
+// Firestore security rules for the Guest's Wishes Book.
+// - Anyone can READ wishes (so every guest sees them).
+// - Anyone can ADD a wish, but only with valid, size-limited fields.
+// - Nobody can edit or delete from the website (you can still moderate
+//   from the Firebase Console).
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /wishes/{wishId} {
+      allow read: if true;
+
+      allow create: if request.resource.data.keys().hasOnly(['name', 'relation', 'message', 'createdAt'])
+        && request.resource.data.name is string
+        && request.resource.data.name.size() > 0
+        && request.resource.data.name.size() <= 60
+        && request.resource.data.relation is string
+        && request.resource.data.relation.size() <= 40
+        && request.resource.data.message is string
+        && request.resource.data.message.size() > 1
+        && request.resource.data.message.size() <= 500
+        && request.resource.data.createdAt == request.time;
+
+      allow update, delete: if false;
+    }
+
+    // Everything else is locked.
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

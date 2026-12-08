@@ -1,0 +1,22 @@
+# Local shared Guest's Wishes Book runtime data
+data/
+
+# Firebase / deployment secrets or local overrides
+.firebase/
+firebase-debug.log
+firestore-debug.log
+.env
+.env.*
+
+# Temporary preview/test files
+_preview.html
+_mobile.html
+_envtest.html
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+.vscode/
+.idea/
