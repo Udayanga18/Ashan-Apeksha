@@ -39,18 +39,20 @@
         <stop offset="1" stop-color="#efd07a" />
       </linearGradient>
       <linearGradient id="leafGrad" x1="0" y1="1" x2="1" y2="0">
-        <stop offset="0" stop-color="#7c926d" />
-        <stop offset="1" stop-color="#b4c4a2" />
+        <stop offset="0" stop-color="#3c5e34" />
+        <stop offset=".55" stop-color="#5d8250" />
+        <stop offset="1" stop-color="#94b383" />
       </linearGradient>
     </defs>
     <!-- Calla Lily cluster -->
     <symbol id="lily" viewBox="-70 -70 140 140">
-      <!-- Stems & broad calla leaves -->
-      <g fill="url(#leafGrad)" stroke="#738764" stroke-width="1" opacity=".9">
-        <path d="M-3 56 C -26 42, -46 20, -40 -6 C -34 -20, -14 -4, -3 30 Z"/>
-        <path d="M3 54 C 24 42, 42 22, 38 -2 C 32 -16, 14 -2, 4 28 Z"/>
+      <!-- Stems & lush calla leaves -->
+      <g fill="url(#leafGrad)" stroke="#3b5a33" stroke-width="1" opacity=".95">
+        <path d="M-3 56 C -28 42, -48 20, -42 -8 C -36 -22, -14 -4, -3 30 Z"/>
+        <path d="M3 54 C 26 42, 46 22, 42 -4 C 36 -18, 14 -2, 4 28 Z"/>
+        <path d="M-2 52 C -18 52, -38 46, -48 32 C -34 22, -16 32, -2 44 Z" opacity=".82"/>
       </g>
-      <g fill="none" stroke="#7d926d" stroke-width="2.2" stroke-linecap="round">
+      <g fill="none" stroke="#45693b" stroke-width="2.3" stroke-linecap="round">
         <path d="M-2 60 C -4 42, -4 26, -3 12"/>
         <path d="M1 58 C 12 42, 20 28, 24 14"/>
       </g>
@@ -67,13 +69,15 @@
         <path d="M-1 16 C -14 2, -18 -20, -4 -30 C 8 -38, 21 -28, 22 -12" fill="none" stroke="#d9ceb9" stroke-width="1.1"/>
       </g>
     </symbol>
-    <!-- Ornamental divider -->
+    <!-- Ornamental divider with botanical leaves -->
     <symbol id="divider" viewBox="0 0 240 30">
-      <path d="M2 15 H95 M145 15 H238" stroke="url(#gold)" stroke-width="1"/>
-      <path d="M95 15 C 105 5, 112 5, 120 15 C 128 25, 135 25, 145 15" stroke="url(#gold)" stroke-width="1" fill="none"/>
-      <path d="M95 15 C 105 25, 112 25, 120 15 C 128 5, 135 5, 145 15" stroke="url(#gold)" stroke-width="1" fill="none"/>
+      <path d="M2 15 H92 M148 15 H238" stroke="url(#gold)" stroke-width="1"/>
+      <path d="M84 15 C 88 9, 94 9, 98 15 C 94 21, 88 21, 84 15 Z" fill="#6f9062" opacity=".75"/>
+      <path d="M156 15 C 152 9, 146 9, 142 15 C 146 21, 152 21, 156 15 Z" fill="#6f9062" opacity=".75"/>
+      <path d="M98 15 C 107 5, 113 5, 120 15 C 127 25, 133 25, 142 15" stroke="url(#gold)" stroke-width="1" fill="none"/>
+      <path d="M98 15 C 107 25, 113 25, 120 15 C 127 5, 133 5, 142 15" stroke="url(#gold)" stroke-width="1" fill="none"/>
       <circle cx="120" cy="15" r="2.4" fill="url(#gold)"/>
-      <circle cx="80" cy="15" r="1.5" fill="url(#gold)"/><circle cx="160" cy="15" r="1.5" fill="url(#gold)"/>
+      <circle cx="72" cy="15" r="1.5" fill="#5e7f52"/><circle cx="168" cy="15" r="1.5" fill="#5e7f52"/>
     </symbol>
     <!-- Icons -->
     <symbol id="i-heart" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.4" d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></symbol>
@@ -95,6 +99,8 @@
   <!-- ================= OPENING ENVELOPE ================= -->
   <div id="opener" class="opener" role="dialog" aria-label="Open invitation">
     <div class="opener__bg"></div>
+    <img class="opener__corner opener__corner--tr" src="assets/images/lily-corner.jpg" alt="" aria-hidden="true" onerror="this.remove()" />
+    <img class="opener__corner opener__corner--bl" src="assets/images/lily-corner.jpg" alt="" aria-hidden="true" onerror="this.remove()" />
     <div class="envelope-float">
       <div class="envelope" id="envelope">
         <div class="envelope__back"></div>
@@ -114,6 +120,7 @@
       <p class="opener__dear" id="guestGreeting">You are cordially invited</p>
       <p class="opener__hint">Tap the seal to open</p>
     </div>
+    <img class="lily-garland lily-garland--opener" src="assets/images/lily-garland.jpg" alt="" aria-hidden="true" onerror="this.remove()" />
   </div>
 
   <canvas id="petals" class="petals" aria-hidden="true"></canvas>
@@ -137,6 +144,8 @@
     <!-- ================= HERO / SAVE THE DATE ================= -->
     <section id="home" class="hero">
       <img class="hero__corner hero__corner--tl" src="assets/images/lily-corner.jpg" alt="" onerror="this.remove()" />
+      <img class="hero__corner hero__corner--tr" src="assets/images/lily-corner.jpg" alt="" onerror="this.remove()" />
+      <img class="hero__corner hero__corner--bl" src="assets/images/lily-corner.jpg" alt="" onerror="this.remove()" />
       <img class="hero__corner hero__corner--br" src="assets/images/lily-corner.jpg" alt="" onerror="this.remove()" />
 
       <div class="hero__content">
@@ -178,6 +187,8 @@
     <!-- ================= INVITATION TEXT ================= -->
     <section id="invite" class="section invite">
       <img class="section__lily section__lily--tl" src="assets/images/lily-corner.jpg" alt="" aria-hidden="true" onerror="this.remove()" />
+      <img class="section__lily section__lily--tr section__lily--sm" src="assets/images/lily-corner.jpg" alt="" aria-hidden="true" onerror="this.remove()" />
+      <img class="section__lily section__lily--bl section__lily--sm" src="assets/images/lily-corner.jpg" alt="" aria-hidden="true" onerror="this.remove()" />
       <img class="section__lily section__lily--br" src="assets/images/lily-corner.jpg" alt="" aria-hidden="true" onerror="this.remove()" />
       <div class="container narrow">
         <svg class="section__bloom reveal"><use href="#lily"/></svg>
@@ -197,6 +208,8 @@
     <section id="couple" class="section couple">
       <img class="section__lily section__lily--tl" src="assets/images/lily-corner.jpg" alt="" aria-hidden="true" onerror="this.remove()" />
       <img class="section__lily section__lily--tr" src="assets/images/lily-corner.jpg" alt="" aria-hidden="true" onerror="this.remove()" />
+      <img class="section__lily section__lily--bl section__lily--sm" src="assets/images/lily-corner.jpg" alt="" aria-hidden="true" onerror="this.remove()" />
+      <img class="section__lily section__lily--br section__lily--sm" src="assets/images/lily-corner.jpg" alt="" aria-hidden="true" onerror="this.remove()" />
       <div class="container">
         <header class="section__head reveal">
           <p class="eyebrow">The Happy Couple</p>
@@ -246,23 +259,30 @@
 
     <!-- ================= SCHEDULE ================= -->
     <section id="schedule" class="section schedule">
+      <img class="section__lily section__lily--tl section__lily--sm" src="assets/images/lily-corner.jpg" alt="" aria-hidden="true" onerror="this.remove()" />
       <img class="section__lily section__lily--tr" src="assets/images/lily-corner.jpg" alt="" aria-hidden="true" onerror="this.remove()" />
       <img class="section__lily section__lily--bl" src="assets/images/lily-corner.jpg" alt="" aria-hidden="true" onerror="this.remove()" />
+      <img class="section__lily section__lily--br section__lily--sm" src="assets/images/lily-corner.jpg" alt="" aria-hidden="true" onerror="this.remove()" />
       <div class="container narrow">
         <header class="section__head reveal">
+          <svg class="section__bloom"><use href="#lily"/></svg>
           <p class="eyebrow">Thursday · 20th May 2027</p>
           <h2 class="section__title">Schedule of Events</h2>
         </header>
         <ol class="timeline" id="timeline"><!-- filled by app.js --></ol>
+        <img class="lily-garland reveal" src="assets/images/lily-garland.jpg" alt="" aria-hidden="true" onerror="this.remove()" />
       </div>
     </section>
 
     <!-- ================= MEMORIES ================= -->
     <section id="memories" class="section memories">
       <img class="section__lily section__lily--tl" src="assets/images/lily-corner.jpg" alt="" aria-hidden="true" onerror="this.remove()" />
+      <img class="section__lily section__lily--tr section__lily--sm" src="assets/images/lily-corner.jpg" alt="" aria-hidden="true" onerror="this.remove()" />
+      <img class="section__lily section__lily--bl section__lily--sm" src="assets/images/lily-corner.jpg" alt="" aria-hidden="true" onerror="this.remove()" />
       <img class="section__lily section__lily--br" src="assets/images/lily-corner.jpg" alt="" aria-hidden="true" onerror="this.remove()" />
       <div class="container">
         <header class="section__head reveal">
+          <svg class="section__bloom"><use href="#lily"/></svg>
           <p class="eyebrow">Our Story</p>
           <h2 class="section__title">Memories</h2>
         </header>
@@ -274,28 +294,36 @@
           <div class="slider__progress"><span id="sliderProgress"></span></div>
         </div>
         <div class="slider__dots" id="sliderDots" role="tablist"></div>
+        <img class="lily-garland reveal" src="assets/images/lily-garland.jpg" alt="" aria-hidden="true" onerror="this.remove()" />
       </div>
     </section>
 
     <!-- ================= VENUE ================= -->
     <section id="venue" class="section venue">
+      <img class="section__lily section__lily--tl section__lily--sm" src="assets/images/lily-corner.jpg" alt="" aria-hidden="true" onerror="this.remove()" />
       <img class="section__lily section__lily--tr" src="assets/images/lily-corner.jpg" alt="" aria-hidden="true" onerror="this.remove()" />
       <img class="section__lily section__lily--bl" src="assets/images/lily-corner.jpg" alt="" aria-hidden="true" onerror="this.remove()" />
+      <img class="section__lily section__lily--br section__lily--sm" src="assets/images/lily-corner.jpg" alt="" aria-hidden="true" onerror="this.remove()" />
       <div class="container">
         <header class="section__head reveal">
+          <svg class="section__bloom"><use href="#lily"/></svg>
           <p class="eyebrow">Where to Find Us</p>
           <h2 class="section__title">Venue Information</h2>
         </header>
         <div class="venue__grid" id="venueGrid"><!-- filled by app.js --></div>
+        <img class="lily-garland lily-garland--wide reveal" src="assets/images/lily-garland.jpg" alt="" aria-hidden="true" onerror="this.remove()" />
       </div>
     </section>
 
     <!-- ================= WISHES ================= -->
     <section id="wishes" class="section wishes">
       <img class="section__lily section__lily--tl" src="assets/images/lily-corner.jpg" alt="" aria-hidden="true" onerror="this.remove()" />
+      <img class="section__lily section__lily--tr section__lily--sm" src="assets/images/lily-corner.jpg" alt="" aria-hidden="true" onerror="this.remove()" />
+      <img class="section__lily section__lily--bl section__lily--sm" src="assets/images/lily-corner.jpg" alt="" aria-hidden="true" onerror="this.remove()" />
       <img class="section__lily section__lily--br" src="assets/images/lily-corner.jpg" alt="" aria-hidden="true" onerror="this.remove()" />
       <div class="container">
         <header class="section__head reveal">
+          <svg class="section__bloom"><use href="#lily"/></svg>
           <p class="eyebrow">Leave Your Blessings</p>
           <h2 class="section__title">Guest's Wishes Book</h2>
           <p class="section__lead">Share your love, prayers and warm wishes for Apeksha &amp; Ashan. Every message will be treasured forever.</p>
@@ -343,6 +371,7 @@
             <p class="wish-note" id="wishNote" hidden></p>
           </div>
         </div>
+        <img class="lily-garland lily-garland--wide reveal" src="assets/images/lily-garland.jpg" alt="" aria-hidden="true" onerror="this.remove()" />
       </div>
     </section>
 

@@ -357,7 +357,8 @@
         x: Math.random() * w, y: top ? -s * 2 - Math.random() * h * .5 : Math.random() * h,
         s, vy: (.35 + Math.random() * .6) * dpr, vx: (Math.random() - .5) * .4 * dpr,
         r: Math.random() * Math.PI * 2, vr: (Math.random() - .5) * .02,
-        sway: Math.random() * Math.PI * 2, flip: Math.random() * Math.PI * 2, a: .55 + Math.random() * .4
+        sway: Math.random() * Math.PI * 2, flip: Math.random() * Math.PI * 2, a: .58 + Math.random() * .38,
+        leaf: Math.random() < .38
       };
     }
     function drawPetal(p) {
@@ -368,9 +369,14 @@
       ctx.globalAlpha = p.a;
       const s = p.s;
       const g = ctx.createLinearGradient(0, -s, 0, s);
-      g.addColorStop(0, "#ffffff"); g.addColorStop(.6, "#fbf8f1"); g.addColorStop(1, "#e9eedd");
+      if (p.leaf) {
+        g.addColorStop(0, "#dbe8d4"); g.addColorStop(.55, "#b7ceb0"); g.addColorStop(1, "#7b9e6e");
+        ctx.strokeStyle = "rgba(77,110,66,.42)";
+      } else {
+        g.addColorStop(0, "#ffffff"); g.addColorStop(.6, "#fbfaf5"); g.addColorStop(1, "#e2ebd9");
+        ctx.strokeStyle = "rgba(184,151,95,.32)";
+      }
       ctx.fillStyle = g;
-      ctx.strokeStyle = "rgba(184,151,95,.35)";
       ctx.lineWidth = .8 * dpr;
       ctx.beginPath();
       ctx.moveTo(0, s);
@@ -379,7 +385,7 @@
       ctx.fill(); ctx.stroke();
       ctx.beginPath();
       ctx.moveTo(0, s * .8); ctx.lineTo(0, -s * .7);
-      ctx.strokeStyle = "rgba(184,151,95,.18)";
+      ctx.strokeStyle = p.leaf ? "rgba(77,110,66,.26)" : "rgba(184,151,95,.18)";
       ctx.stroke();
       ctx.restore();
     }
