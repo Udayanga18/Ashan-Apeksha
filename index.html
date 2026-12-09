@@ -30,34 +30,42 @@
         <stop offset="1" stop-color="#e6d3ad" />
       </linearGradient>
       <linearGradient id="petalGrad" x1="0" y1="1" x2="0" y2="0">
-        <stop offset="0" stop-color="#eef0e6" />
-        <stop offset=".45" stop-color="#ffffff" />
-        <stop offset="1" stop-color="#fbf7ef" />
+        <stop offset="0" stop-color="#eef2e7" />
+        <stop offset=".35" stop-color="#ffffff" />
+        <stop offset="1" stop-color="#fffdf8" />
+      </linearGradient>
+      <linearGradient id="spadixGrad" x1="0" y1="1" x2="0" y2="0">
+        <stop offset="0" stop-color="#c9963b" />
+        <stop offset="1" stop-color="#efd07a" />
+      </linearGradient>
+      <linearGradient id="leafGrad" x1="0" y1="1" x2="1" y2="0">
+        <stop offset="0" stop-color="#7c926d" />
+        <stop offset="1" stop-color="#b4c4a2" />
       </linearGradient>
     </defs>
-    <!-- Lily bloom -->
+    <!-- Calla Lily cluster -->
     <symbol id="lily" viewBox="-70 -70 140 140">
-      <g stroke="#cbb68d" stroke-width="1.2" fill="url(#petalGrad)">
-        <path d="M0 0 C 14 -18, 12 -46, 0 -64 C -12 -46, -14 -18, 0 0 Z" transform="rotate(0)"/>
-        <path d="M0 0 C 14 -18, 12 -46, 0 -64 C -12 -46, -14 -18, 0 0 Z" transform="rotate(60)"/>
-        <path d="M0 0 C 14 -18, 12 -46, 0 -64 C -12 -46, -14 -18, 0 0 Z" transform="rotate(120)"/>
-        <path d="M0 0 C 14 -18, 12 -46, 0 -64 C -12 -46, -14 -18, 0 0 Z" transform="rotate(180)"/>
-        <path d="M0 0 C 14 -18, 12 -46, 0 -64 C -12 -46, -14 -18, 0 0 Z" transform="rotate(240)"/>
-        <path d="M0 0 C 14 -18, 12 -46, 0 -64 C -12 -46, -14 -18, 0 0 Z" transform="rotate(300)"/>
+      <!-- Stems & broad calla leaves -->
+      <g fill="url(#leafGrad)" stroke="#738764" stroke-width="1" opacity=".9">
+        <path d="M-3 56 C -26 42, -46 20, -40 -6 C -34 -20, -14 -4, -3 30 Z"/>
+        <path d="M3 54 C 24 42, 42 22, 38 -2 C 32 -16, 14 -2, 4 28 Z"/>
       </g>
-      <g stroke="#d8cdb8" stroke-width=".8" fill="none" opacity=".9">
-        <path d="M0 -6 L0 -44" transform="rotate(0)"/><path d="M0 -6 L0 -44" transform="rotate(60)"/>
-        <path d="M0 -6 L0 -44" transform="rotate(120)"/><path d="M0 -6 L0 -44" transform="rotate(180)"/>
-        <path d="M0 -6 L0 -44" transform="rotate(240)"/><path d="M0 -6 L0 -44" transform="rotate(300)"/>
+      <g fill="none" stroke="#7d926d" stroke-width="2.2" stroke-linecap="round">
+        <path d="M-2 60 C -4 42, -4 26, -3 12"/>
+        <path d="M1 58 C 12 42, 20 28, 24 14"/>
       </g>
-      <g stroke="#a9b48f" stroke-width="1.1" fill="#b8975f">
-        <line x1="0" y1="0" x2="10" y2="-24"/><circle cx="10" cy="-25" r="2.4" stroke="none"/>
-        <line x1="0" y1="0" x2="-10" y2="-24"/><circle cx="-10" cy="-25" r="2.4" stroke="none"/>
-        <line x1="0" y1="0" x2="22" y2="-12"/><circle cx="23" cy="-12" r="2.4" stroke="none"/>
-        <line x1="0" y1="0" x2="-22" y2="-12"/><circle cx="-23" cy="-12" r="2.4" stroke="none"/>
-        <line x1="0" y1="0" x2="2" y2="-30"/><circle cx="2" cy="-31" r="2.6" fill="#9fae86" stroke="none"/>
+      <!-- Secondary right Calla Lily bloom -->
+      <g transform="translate(26, 6) rotate(26) scale(.56)">
+        <path d="M0 16 C -20 6, -28 -16, -16 -38 C -8 -52, 6 -62, 18 -60 C 12 -44, 24 -30, 22 -12 C 20 4, 10 12, 0 16 Z" fill="url(#petalGrad)" stroke="#cbb68d" stroke-width="1.6"/>
+        <path d="M0 4 C 0 -10, 2 -24, 5 -36" fill="none" stroke="url(#spadixGrad)" stroke-width="5.5" stroke-linecap="round"/>
+        <path d="M-1 14 C -12 2, -14 -18, -2 -26 C 8 -32, 18 -22, 19 -10" fill="none" stroke="#d8cdb8" stroke-width="1.2"/>
       </g>
-      <circle r="4" fill="#dfe6cf"/>
+      <!-- Primary White Calla Lily bloom -->
+      <g transform="translate(-8, -4) rotate(-8)">
+        <path d="M0 18 C -24 8, -34 -16, -22 -40 C -12 -56, 4 -66, 18 -64 C 10 -46, 26 -32, 24 -12 C 22 4, 10 14, 0 18 Z" fill="url(#petalGrad)" stroke="#cbb68d" stroke-width="1.3"/>
+        <path d="M-1 5 C -1 -10, 2 -26, 6 -40" fill="none" stroke="url(#spadixGrad)" stroke-width="5.2" stroke-linecap="round"/>
+        <path d="M-1 16 C -14 2, -18 -20, -4 -30 C 8 -38, 21 -28, 22 -12" fill="none" stroke="#d9ceb9" stroke-width="1.1"/>
+      </g>
     </symbol>
     <!-- Ornamental divider -->
     <symbol id="divider" viewBox="0 0 240 30">

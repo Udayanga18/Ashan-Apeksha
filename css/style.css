@@ -73,15 +73,15 @@ a { color: inherit; }
 .section__lily--br { right: -24px; bottom: -20px; transform: rotate(180deg); }
 .section__bloom { width: 50px; height: 50px; margin: 0 auto 14px; opacity: .92; }
 .lily-garland {
-  width: min(640px, 92vw);
+  width: min(660px, 92vw);
   margin: 22px auto 0;
-  aspect-ratio: 3.45 / 1;
+  aspect-ratio: 3.05 / 1;
   object-fit: cover;
   object-position: bottom center;
   mix-blend-mode: multiply;
   filter: contrast(1.06) brightness(1.02);
   pointer-events: none;
-  opacity: .95;
+  opacity: .96;
 }
 .lily-garland--wide { width: min(760px, 94vw); margin-top: 38px; }
 .lily-garland--footer { width: min(560px, 90vw); margin: 0 auto 22px; }
@@ -380,8 +380,8 @@ a { color: inherit; }
 }
 
 .hero__content { position: relative; z-index: 2; max-width: 640px; }
-.hero__lily { width: 52px; height: 52px; margin: 4px auto 2px; animation: bloom 6s ease-in-out infinite; }
-@keyframes bloom { 50% { transform: rotate(18deg) scale(1.06); } }
+.hero__lily { width: 58px; height: 58px; margin: 4px auto 2px; animation: bloom 6s ease-in-out infinite; }
+@keyframes bloom { 0%, 100% { transform: rotate(-2deg) scale(1); } 50% { transform: rotate(3deg) scale(1.05); } }
 
 .hero__names {
   margin: 0; font-weight: 400; line-height: 1;
