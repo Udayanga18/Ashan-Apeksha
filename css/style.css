@@ -30,9 +30,21 @@
   --ease: cubic-bezier(.22, .8, .24, 1);
 }
 
-*, *::before, *::after { box-sizing: border-box; }
+*, *::before, *::after {
+  box-sizing: border-box;
+  caret-color: transparent;
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-touch-callout: none;
+}
 
-html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; scrollbar-gutter: stable; }
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+  scrollbar-gutter: stable;
+  -webkit-tap-highlight-color: transparent;
+  cursor: default;
+}
 
 body {
   margin: 0;
@@ -43,6 +55,7 @@ body {
   background: var(--ivory);
   overflow-x: hidden;
   -webkit-font-smoothing: antialiased;
+  cursor: default;
 }
 body.is-locked { overflow: hidden; height: 100vh; }
 
@@ -52,6 +65,14 @@ img { max-width: 100%; display: block; }
 svg { display: block; }
 button { font: inherit; color: inherit; cursor: pointer; }
 a { color: inherit; }
+a[href] { cursor: pointer; }
+:focus:not(:focus-visible) { outline: none; }
+input, textarea {
+  caret-color: var(--ink);
+  -webkit-user-select: text;
+  user-select: text;
+  cursor: text;
+}
 
 .container { width: min(1120px, 92vw); margin: 0 auto; position: relative; }
 .container.narrow { width: min(760px, 92vw); }
