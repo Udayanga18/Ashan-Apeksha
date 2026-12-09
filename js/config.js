@@ -21,8 +21,8 @@ window.WEDDING = {
   },
 
   /* ---------- Date (Sri Lanka time, +05:30) ---------- */
-  date: "2027-05-20T10:00:00+05:30",     // used for the countdown & calendar
-  endDate: "2027-05-20T16:00:00+05:30",  // used for the calendar entry
+  date: "2027-05-20T15:00:00+05:30",     // used for the countdown & calendar
+  endDate: "2027-05-20T23:45:00+05:30",  // used for the calendar entry
 
   /* ---------- Venues ---------- */
   venues: [
@@ -31,7 +31,7 @@ window.WEDDING = {
       label: "Holy Matrimony",
       name: "St. Michael's Church",
       area: "Koralawella",
-      time: "10:00 AM",
+      time: "3.00 p.m",
       mapQuery: "St. Michael's Church Koralawella Moratuwa",
       link: "https://maps.app.goo.gl/29hq5wHfkvx1Fi348"
     },
@@ -40,22 +40,22 @@ window.WEDDING = {
       label: "Wedding Reception",
       name: "Rock House",
       area: "Piliyandala",
-      time: "12:30 PM onwards",
+      time: "5.30 p.m onwards",
       mapQuery: "Rock House Piliyandala",
       link: "https://maps.app.goo.gl/HtsUjeXjKs6Ce22EA"
     }
   ],
 
   /* ---------- Schedule of Events ----------
-     >>> Please update the times to match your actual programme. <<<
      icon: ring | church | camera | glass | music | dinner | heart          */
   schedule: [
-    { time: "9:30 AM",  title: "Guests Arrive",            place: "St. Michael's Church, Koralawella", icon: "heart"  },
-    { time: "10:00 AM", title: "Holy Matrimony",            place: "St. Michael's Church, Koralawella", icon: "church" },
-    { time: "11:30 AM", title: "Blessings & Photographs",   place: "St. Michael's Church, Koralawella", icon: "camera" },
-    { time: "12:30 PM", title: "Reception & Welcome Drinks", place: "Rock House, Piliyandala",          icon: "glass"  },
-    { time: "1:30 PM",  title: "Grand Entrance & Toast",    place: "Rock House, Piliyandala",           icon: "ring"   },
-    { time: "2:00 PM",  title: "Wedding Lunch & Celebrations", place: "Rock House, Piliyandala",        icon: "dinner" }
+    { time: "2.45 p.m",  title: "Guests Arrive",              place: "St. Michael's Church, Koralawella",              icon: "heart"  },
+    { time: "3.00 p.m",  title: "Holy Matrimony",             place: "St. Michael's Church, Koralawella",              icon: "church" },
+    { time: "5.30 p.m",  title: "Reception & Welcome Drinks", place: "Rock House, Piliyandala",                      icon: "glass"  },
+    { time: "6.00 p.m",  title: "Grand Entrance & Toast",     place: "Rock House, Piliyandala",                      icon: "ring"   },
+    { time: "8.30 p.m",  title: "Opening Of Dinner Buffet",   place: "Rock House, Piliyandala",                      icon: "dinner" },
+    { time: "9.00 p.m",  title: "Dancing Floor Opening",      place: "Rock House, Piliyandala",                      icon: "music"  },
+    { time: "11.45 p.m", title: "Newlyweds’ Exit",            place: "Rock House, Piliyandala to their new Beginning", icon: "heart"  }
   ],
 
   /* ---------- Memories slideshow ----------

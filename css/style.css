@@ -49,7 +49,7 @@ svg { display: block; }
 button { font: inherit; color: inherit; cursor: pointer; }
 a { color: inherit; }
 
-.container { width: min(1120px, 92vw); margin: 0 auto; }
+.container { width: min(1120px, 92vw); margin: 0 auto; position: relative; }
 .container.narrow { width: min(760px, 92vw); }
 
 /* ---------- Typography helpers ---------- */
@@ -61,7 +61,30 @@ a { color: inherit; }
   color: var(--gold);
   margin: 0 0 .6rem;
 }
-.section { padding: clamp(68px, 8.5vw, 112px) 0; position: relative; }
+.section { padding: clamp(68px, 8.5vw, 112px) 0; position: relative; overflow: clip; }
+.section__lily {
+  position: absolute; width: clamp(210px, 28vw, 370px);
+  pointer-events: none; mix-blend-mode: multiply; opacity: .82;
+  filter: contrast(1.06) brightness(1.02);
+}
+.section__lily--tl { left: -24px; top: -20px; }
+.section__lily--tr { right: -24px; top: -20px; transform: scaleX(-1); }
+.section__lily--bl { left: -24px; bottom: -20px; transform: scaleY(-1); }
+.section__lily--br { right: -24px; bottom: -20px; transform: rotate(180deg); }
+.section__bloom { width: 50px; height: 50px; margin: 0 auto 14px; opacity: .92; }
+.lily-garland {
+  width: min(640px, 92vw);
+  margin: 22px auto 0;
+  aspect-ratio: 3.45 / 1;
+  object-fit: cover;
+  object-position: bottom center;
+  mix-blend-mode: multiply;
+  filter: contrast(1.06) brightness(1.02);
+  pointer-events: none;
+  opacity: .95;
+}
+.lily-garland--wide { width: min(760px, 94vw); margin-top: 38px; }
+.lily-garland--footer { width: min(560px, 90vw); margin: 0 auto 22px; }
 .section__head { text-align: center; margin-bottom: clamp(34px, 5vw, 54px); }
 .section__title {
   font-family: var(--f-script);
@@ -129,8 +152,8 @@ a { color: inherit; }
 }
 .opener__bg {
   position: absolute; inset: 0;
-  background: url("../assets/images/lily-corner.jpg") left top / min(62vw, 440px) no-repeat;
-  opacity: .7;
+  background: url("../assets/images/lily-corner.jpg") left top / min(64vw, 460px) no-repeat;
+  opacity: .88;
 }
 .opener__bg::after {
   content: ""; position: absolute; inset: 0;
@@ -475,10 +498,15 @@ a { color: inherit; }
 .person__photo.has-img::after { display: none; }
 .monogram { font-family: var(--f-script); font-size: 7rem; color: var(--gold); line-height: 1; position: relative; z-index: 1; margin-top: 30%; }
 .person__lily {
-  position: absolute; right: -22px; bottom: -18px; width: 74px; height: 74px;
+  position: absolute; right: -24px; bottom: -18px; width: 78px; height: 78px;
   filter: drop-shadow(0 6px 10px rgba(0,0,0,.08));
 }
-[data-person="groom"] .person__lily { right: auto; left: -22px; }
+.person__lily--bud {
+  right: 26px; bottom: -26px; width: 46px; height: 46px;
+  transform: rotate(-28deg); opacity: .92;
+}
+[data-person="groom"] .person__lily { right: auto; left: -24px; }
+[data-person="groom"] .person__lily--bud { left: 26px; right: auto; transform: rotate(28deg); }
 [data-person="groom"] .person__photo::after { transform: scaleX(-1); }
 .person__role { font-family: var(--f-sans); font-size: .7rem; letter-spacing: .4em; text-transform: uppercase; color: var(--gold); margin: 0; }
 .person__name { font-family: var(--f-script); font-weight: 400; font-size: clamp(2.4rem, 6vw, 3.2rem); margin: 4px 0 10px; line-height: 1.15; }
@@ -603,9 +631,9 @@ a { color: inherit; }
 .venue-card:hover { transform: translateY(-6px); box-shadow: var(--shadow); }
 .venue-card__body { padding: 30px 30px 26px; text-align: center; position: relative; flex: 1; }
 .venue-card__body::before {
-  content: ""; position: absolute; right: -40px; top: -40px; width: 170px; height: 170px;
+  content: ""; position: absolute; right: -36px; top: -36px; width: 185px; height: 185px;
   background: url("../assets/images/lily-corner.jpg") center / contain no-repeat;
-  transform: rotate(90deg); opacity: .5; mix-blend-mode: multiply; pointer-events: none;
+  transform: rotate(90deg); opacity: .78; mix-blend-mode: multiply; pointer-events: none;
 }
 .venue-card__icon {
   width: 60px; height: 60px; margin: 0 auto 14px; border-radius: 50%;
@@ -697,12 +725,25 @@ a { color: inherit; }
    ========================================================================== */
 .footer {
   position: relative; overflow: hidden; text-align: center;
-  padding: 100px 20px 140px; background: var(--white);
+  padding: 96px 20px 136px; background: var(--white);
 }
-.footer__corner { position: absolute; right: -30px; bottom: -30px; width: min(48vw, 300px); transform: rotate(180deg); mix-blend-mode: multiply; opacity: .8; pointer-events: none; }
-.footer__thanks { font-style: italic; color: var(--ink-soft); font-size: 1.2rem; margin: 28px 0 4px; }
-.footer__names { font-family: var(--f-script); font-size: clamp(3rem, 9vw, 4.4rem); margin: 0; line-height: 1.2; }
-.footer__date { font-family: var(--f-sans); letter-spacing: .4em; color: var(--gold-deep); font-size: .8rem; margin: 6px 0 28px; }
+.footer__corner {
+  position: absolute; bottom: -12px; width: min(50vw, 330px);
+  mix-blend-mode: multiply; opacity: .88; pointer-events: none;
+  filter: contrast(1.06) brightness(1.02);
+}
+.footer__corner--bl { left: -28px; transform: scaleY(-1); }
+.footer__corner--br { right: -28px; transform: rotate(180deg); }
+.footer__thanks { font-style: italic; color: var(--ink-soft); font-size: 1.2rem; margin: 28px 0 4px; position: relative; z-index: 1; }
+.footer__names { font-family: var(--f-script); font-size: clamp(3rem, 9vw, 4.4rem); margin: 0; line-height: 1.2; position: relative; z-index: 1; }
+.footer__date { font-family: var(--f-sans); letter-spacing: .4em; color: var(--gold-deep); font-size: .8rem; margin: 6px 0 10px; position: relative; z-index: 1; }
+.footer__copy {
+  position: relative; z-index: 1;
+  margin: 0 auto; max-width: 92vw;
+  font-family: var(--f-sans); font-size: .78rem; letter-spacing: .08em;
+  color: var(--ink-soft);
+}
+.footer__heart { color: var(--gold-deep); font-size: .95em; }
 
 /* ==========================================================================
    REVEAL ANIMATIONS
@@ -726,6 +767,10 @@ a { color: inherit; }
 }
 @media (max-width: 640px) {
   body { font-size: 17px; }
+  .section__lily { width: min(50vw, 220px); opacity: .62; }
+  .hero__corner { width: min(64vw, 390px); }
+  .footer__corner { width: min(44vw, 190px); opacity: .72; }
+  .footer__copy { max-width: 78vw; font-size: .72rem; line-height: 1.55; }
   .timeline::before { left: 28px; }
   .tl-item { grid-template-columns: 56px 1fr; gap: 16px; }
   .tl-item__icon { grid-column: 1; }

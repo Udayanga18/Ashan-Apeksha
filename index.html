@@ -148,7 +148,7 @@
             <span class="hero__date-day">20</span>
             <span class="hero__date-year">2027</span>
           </span>
-          <span class="hero__date-side">10.00 AM</span>
+          <span class="hero__date-side">3.00 PM</span>
         </div>
 
         <div class="countdown reveal" id="countdown" aria-live="polite">
@@ -169,7 +169,10 @@
 
     <!-- ================= INVITATION TEXT ================= -->
     <section id="invite" class="section invite">
+      <img class="section__lily section__lily--tl" src="assets/images/lily-corner.jpg" alt="" aria-hidden="true" onerror="this.remove()" />
+      <img class="section__lily section__lily--br" src="assets/images/lily-corner.jpg" alt="" aria-hidden="true" onerror="this.remove()" />
       <div class="container narrow">
+        <svg class="section__bloom reveal"><use href="#lily"/></svg>
         <svg class="divider reveal"><use href="#divider"/></svg>
         <p class="verse reveal">“Love is patient, love is kind… It always protects, always trusts, always hopes, always perseveres.”</p>
         <p class="verse-ref reveal">1 Corinthians 13 : 4–7</p>
@@ -178,11 +181,14 @@
           we request the honour of your presence as we unite in the Sacrament of Holy Matrimony.
         </p>
         <svg class="divider reveal"><use href="#divider"/></svg>
+        <img class="lily-garland reveal" src="assets/images/lily-garland.jpg" alt="" aria-hidden="true" onerror="this.remove()" />
       </div>
     </section>
 
     <!-- ================= COUPLE ================= -->
     <section id="couple" class="section couple">
+      <img class="section__lily section__lily--tl" src="assets/images/lily-corner.jpg" alt="" aria-hidden="true" onerror="this.remove()" />
+      <img class="section__lily section__lily--tr" src="assets/images/lily-corner.jpg" alt="" aria-hidden="true" onerror="this.remove()" />
       <div class="container">
         <header class="section__head reveal">
           <p class="eyebrow">The Happy Couple</p>
@@ -194,6 +200,7 @@
             <div class="person__frame">
               <div class="person__photo" id="bridePhoto"><span class="monogram">A</span></div>
               <svg class="person__lily"><use href="#lily"/></svg>
+              <svg class="person__lily person__lily--bud"><use href="#lily"/></svg>
             </div>
             <p class="person__role">The Bride</p>
             <h3 class="person__name" id="brideName">Apeksha Fernando</h3>
@@ -213,6 +220,7 @@
             <div class="person__frame">
               <div class="person__photo" id="groomPhoto"><span class="monogram">A</span></div>
               <svg class="person__lily"><use href="#lily"/></svg>
+              <svg class="person__lily person__lily--bud"><use href="#lily"/></svg>
             </div>
             <p class="person__role">The Groom</p>
             <h3 class="person__name" id="groomName">Ashan Perera</h3>
@@ -224,11 +232,14 @@
             </p>
           </article>
         </div>
+        <img class="lily-garland lily-garland--wide reveal" src="assets/images/lily-garland.jpg" alt="" aria-hidden="true" onerror="this.remove()" />
       </div>
     </section>
 
     <!-- ================= SCHEDULE ================= -->
     <section id="schedule" class="section schedule">
+      <img class="section__lily section__lily--tr" src="assets/images/lily-corner.jpg" alt="" aria-hidden="true" onerror="this.remove()" />
+      <img class="section__lily section__lily--bl" src="assets/images/lily-corner.jpg" alt="" aria-hidden="true" onerror="this.remove()" />
       <div class="container narrow">
         <header class="section__head reveal">
           <p class="eyebrow">Thursday · 20th May 2027</p>
@@ -240,6 +251,8 @@
 
     <!-- ================= MEMORIES ================= -->
     <section id="memories" class="section memories">
+      <img class="section__lily section__lily--tl" src="assets/images/lily-corner.jpg" alt="" aria-hidden="true" onerror="this.remove()" />
+      <img class="section__lily section__lily--br" src="assets/images/lily-corner.jpg" alt="" aria-hidden="true" onerror="this.remove()" />
       <div class="container">
         <header class="section__head reveal">
           <p class="eyebrow">Our Story</p>
@@ -258,6 +271,8 @@
 
     <!-- ================= VENUE ================= -->
     <section id="venue" class="section venue">
+      <img class="section__lily section__lily--tr" src="assets/images/lily-corner.jpg" alt="" aria-hidden="true" onerror="this.remove()" />
+      <img class="section__lily section__lily--bl" src="assets/images/lily-corner.jpg" alt="" aria-hidden="true" onerror="this.remove()" />
       <div class="container">
         <header class="section__head reveal">
           <p class="eyebrow">Where to Find Us</p>
@@ -269,6 +284,8 @@
 
     <!-- ================= WISHES ================= -->
     <section id="wishes" class="section wishes">
+      <img class="section__lily section__lily--tl" src="assets/images/lily-corner.jpg" alt="" aria-hidden="true" onerror="this.remove()" />
+      <img class="section__lily section__lily--br" src="assets/images/lily-corner.jpg" alt="" aria-hidden="true" onerror="this.remove()" />
       <div class="container">
         <header class="section__head reveal">
           <p class="eyebrow">Leave Your Blessings</p>
@@ -291,6 +308,7 @@
                 <option>Friend of the Bride</option>
                 <option>Friend of the Groom</option>
                 <option>Friend of the Couple</option>
+                <option>Jesus Youth Family</option>
                 <option>Colleague</option>
               </select>
             </div>
@@ -321,13 +339,16 @@
     </section>
 
     <!-- ================= FOOTER ================= -->
-    <footer class="footer">
-      <img class="footer__corner" src="assets/images/lily-corner.jpg" alt="" onerror="this.remove()" />
+    <footer class="footer" id="footer">
+      <img class="footer__corner footer__corner--bl" src="assets/images/lily-corner.jpg" alt="" aria-hidden="true" onerror="this.remove()" />
+      <img class="footer__corner footer__corner--br" src="assets/images/lily-corner.jpg" alt="" aria-hidden="true" onerror="this.remove()" />
+      <svg class="section__bloom"><use href="#lily"/></svg>
       <svg class="divider"><use href="#divider"/></svg>
       <p class="footer__thanks">Your presence is the greatest gift</p>
       <p class="footer__names">Apeksha &amp; Ashan</p>
       <p class="footer__date">20 · 05 · 2027</p>
-      <button class="btn btn--ghost btn--small" id="shareBtn" type="button"><svg><use href="#i-share"/></svg>Share Invitation</button>
+      <img class="lily-garland lily-garland--footer" src="assets/images/lily-garland.jpg" alt="" aria-hidden="true" onerror="this.remove()" />
+      <p class="footer__copy">&copy; 2027 Apeksha &amp; Ashan. All Rights Received. Made with <span class="footer__heart" aria-label="love">&#9829;</span></p>
     </footer>
   </main>
 

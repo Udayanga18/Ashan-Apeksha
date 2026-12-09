@@ -345,7 +345,7 @@
   const Petals = (() => {
     const c = $("#petals"), ctx = c.getContext("2d");
     let w, h, dpr, petals = [], running = false, last = 0;
-    const BASE = window.innerWidth < 700 ? 10 : 16;
+    const BASE = window.innerWidth < 700 ? 14 : 22;
 
     function resize() {
       dpr = Math.min(window.devicePixelRatio || 1, 2);
@@ -655,19 +655,6 @@
   }
 
   /* ==========================================================================
-     Share
-     ========================================================================== */
-  function initShare() {
-    $("#shareBtn").addEventListener("click", async () => {
-      const url = location.origin && location.origin !== "null" ? location.href.split("?")[0] : location.href;
-      const data = { title: "Apeksha & Ashan – Wedding Invitation", text: "You're invited to the wedding of Apeksha & Ashan · 20.05.2027", url };
-      if (navigator.share) { try { await navigator.share(data); } catch {} return; }
-      try { await navigator.clipboard.writeText(url); toast("Invitation link copied ♡"); }
-      catch { prompt("Copy this link:", url); }
-    });
-  }
-
-  /* ==========================================================================
      Boot
      ========================================================================== */
   document.addEventListener("DOMContentLoaded", () => {
@@ -680,7 +667,6 @@
     initCalendar();
     initObservers();
     initOpener();
-    initShare();
     initWishes();
     Petals.start();
   });
